@@ -1,4 +1,4 @@
-# 🏆 test.md — laboratório de conquistas do GitHub
+# 🏆 achievements.md — laboratório de conquistas do GitHub
 
 Repositório de testes do **GustavoTsu777**, usado para desbloquear as conquistas (*achievements*) do perfil do GitHub.
 Aqui fica o passo a passo de cada uma, do jeito que foi feito aqui.
@@ -20,7 +20,7 @@ Aqui fica o passo a passo de cada uma, do jeito que foi feito aqui.
 4. Clique em **Merge pull request → Confirm merge**.
 5. Repita mais uma vez para chegar a 2 PRs mergeados.
 
-✅ Feito aqui no PR **#1** (`pull-shark`).
+✅ Desbloqueada em 26/11 — 2º PR mergeado: DevNexus-ProjectAlpha/Project-alpha-Bootstrap#3.
 
 ---
 
@@ -61,16 +61,18 @@ Aqui fica o passo a passo de cada uma, do jeito que foi feito aqui.
    ```
 3. Faça o merge do PR.
 
+✅ Feito aqui na branch `pair-extraordinaire`, com o colega **IgorSantos-Comp** como coautor.
+
 ---
 
 ## 📋 Checklist
 
 | Conquista | Como | Status |
 |---|---|---|
-| 🦈 Pull Shark | 2 PRs mergeados | ✅ PR #1 · falta mais 1 se ainda não apareceu |
+| 🦈 Pull Shark | 2 PRs mergeados | ✅ desbloqueada em 26/11 |
 | 🤠 YOLO | Mergear PR com revisão pendente | ✅ conseguido |
-| ⚡ Quickdraw | Fechar issue/PR em até 5 min | ⬜ |
-| 👥 Pair Extraordinaire | Commit com `Co-authored-by` mergeado | ⬜ |
+| ⚡ Quickdraw | Fechar issue/PR em até 5 min | ✅ conseguido |
+| 👥 Pair Extraordinaire | Commit com `Co-authored-by` mergeado | ✅ PR `pair-extraordinaire` (com IgorSantos-Comp) |
 
 ---
 
