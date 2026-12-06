@@ -61,7 +61,7 @@ Aqui fica o passo a passo de cada uma, do jeito que foi feito aqui.
    ```
 3. Faça o merge do PR.
 
-✅ Feito aqui na branch `pair-extraordinaire`, com o colega **IgorSantos-Comp** como coautor.
+✅ Feito aqui na branch `pair-extraordinaire`, com o colega **IgorSantos-Comp** como coautor!
 
 ---
 
